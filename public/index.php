@@ -12,9 +12,13 @@ Flight::register('db', 'PDO', [$dsn, $db['user'], $db['pass'], [
 ]]);
 
 // ── route ───────────────────────────────────────────────────────────────────────────
+// ── accueil ──────────────────────────────
 Flight::route('/', function () { Flight::redirect('/accueil'); });
 Flight::route('/accueil', function () { Flight::render('accueil'); });
 Flight::route('/benefices', function () { Flight::render('list'); });
+
+// ── tournee ──────────────────────────────
+Flight::route('/tournee', function () { Flight::render('tournee'); });
 
 // ── start ───────────────────────────────────────────────────────────────────────────
 Flight::start();
