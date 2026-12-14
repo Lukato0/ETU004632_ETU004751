@@ -32,7 +32,7 @@
 | 0. Préparation | 6 / 6 |
 | 1. Conception de la base | 8 / 8 |
 | 2. Jeu de données de test | 6 / 6 |
-| 3. Saisie des tournées | / 5 |
+| 3. Saisie des tournées | 4 / 5 |
 | 4. Requêtes : bénéfices et rentabilité | / 6 |
 | 5. Pannes et disponibilité | / 5 |
 | 6. Salaire des livreurs | / 7 |
@@ -83,9 +83,9 @@ Livrables de cette partie : schéma et script `database/create_tables.sql` dans 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
 | [x] | Formulaire de saisie : date et heure de début | ETU004632 | Fait | Champ `datetime-local` ajouté dans `app/views/tournee.php` |
-| [ ] | Formulaire de saisie : date et heure de fin | | À faire | |
-| [ ] | Formulaire de saisie : montant de la recette (frais de livraison encaissés) | | À faire | |
-| [ ] | Formulaire de saisie : montant du carburant | | À faire | |
+| [x] | Formulaire de saisie : date et heure de fin | ETU004632 | Fait | Champ `datetime-local` ajouté dans `app/views/tournee.php` |
+| [x] | Formulaire de saisie : montant de la recette (frais de livraison encaissés) | ETU004632 | Fait | Champ numérique non négatif, précision 0,01 |
+| [x] | Formulaire de saisie : montant du carburant | ETU004632 | Fait | Champ numérique non négatif, précision 0,01 |
 | [ ] | Contrôle : un livreur ne change pas de moto en cours de tournée, et la fin est postérieure au début | | À faire | |
 
 ## 4. Requêtes : bénéfices et rentabilité

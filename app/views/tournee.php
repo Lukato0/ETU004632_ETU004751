@@ -13,6 +13,19 @@
         <form method="post">
             <label for="debut">Date et heure de début</label>
             <input type="datetime-local" id="debut" name="debut" required>
+            <br>
+
+            <label for="fin">Date et heure de fin</label>
+            <input type="datetime-local" id="fin" name="fin" required>
+            <br>
+
+            <label for="recette">Montant de la recette (frais de livraison encaissés)</label>
+            <input type="number" id="recette" name="recette" min="0" step="0.01" required>
+            <br>
+
+            <label for="carburant">Montant du carburant</label>
+            <input type="number" id="carburant" name="carburant" min="0" step="0.01" required>
+            <br>
         </form>
     </section>
 </body>
