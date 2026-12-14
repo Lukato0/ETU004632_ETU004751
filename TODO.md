@@ -82,7 +82,7 @@ Livrables de cette partie : schéma et script `database/create_tables.sql` dans 
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Formulaire de saisie : date et heure de début | | À faire | |
+| [x] | Formulaire de saisie : date et heure de début | ETU004632 | Fait | Champ `datetime-local` ajouté dans `app/views/tournee.php` |
 | [ ] | Formulaire de saisie : date et heure de fin | | À faire | |
 | [ ] | Formulaire de saisie : montant de la recette (frais de livraison encaissés) | | À faire | |
 | [ ] | Formulaire de saisie : montant du carburant | | À faire | |
@@ -136,7 +136,7 @@ Indice de conception : conserver l'historique des paramètres avec une date d'ap
 | [ ] | Page des tournées les plus rentables par jour (requête 4) | | À faire | |
 | [ ] | Pages pannes : saisie, motos disponibles, taux de pannes | | À faire | |
 | [ ] | Page salaire journalier et page de paramétrage des pourcentages | | À faire | |
-| [ ] | Navigation entre les pages (menu) | | À faire | |
+| [x] | Navigation entre les pages (menu) | | Fait | Menu partagé dans `app/views/components/nav.php` |
 
 ## 8. Finalisation
 

@@ -16,7 +16,7 @@ try {
     <title>Accueil - Livraison Moto</title>
 </head>
 <body>
-    <h1>Coopérative de livraison à moto</h1>
-    <p>Statut connexion base : <?= htmlspecialchars($dbStatus) ?></p>
+
+    <?php require_once __DIR__ . '/components/nav.php'; ?>
 </body>
 </html>
