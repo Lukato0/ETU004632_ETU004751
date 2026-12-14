@@ -20,5 +20,20 @@ Flight::route('/benefices', function () { Flight::render('list'); });
 // ── tournee ──────────────────────────────
 Flight::route('/tournee', function () { Flight::render('tournee'); });
 
+// ── pannes ───────────────────────────────
+Flight::route('GET /pannes', function () { Flight::render('pannes'); });
+Flight::route('POST /pannes', function () {
+    $pdo = Flight::db();
+    $fin = $_POST['fin'] !== '' ? str_replace('T', ' ', $_POST['fin']) : null;
+    $stmt = $pdo->prepare("INSERT INTO pannes_moto (moto_id, debut, fin, description) VALUES (?, ?, ?, ?)");
+    $stmt->execute([
+        $_POST['moto_id'],
+        str_replace('T', ' ', $_POST['debut']),
+        $fin,
+        $_POST['description']
+    ]);
+    Flight::redirect('/pannes');
+});
+
 // ── start ───────────────────────────────────────────────────────────────────────────
 Flight::start();

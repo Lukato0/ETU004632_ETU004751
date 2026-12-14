@@ -76,8 +76,8 @@ $tourneesRentables = $pdo->query("
     <title>Bénéfices et rentabilité</title>
 </head>
 <body>
+    <?php require_once __DIR__ . '/components/nav.php'; ?>
     <h1>Bénéfices et rentabilité</h1>
-    <p><a href="/accueil">Accueil</a></p>
 
     <h2>1. Liste par jour des motos et du livreur correspondant</h2>
     <table>
