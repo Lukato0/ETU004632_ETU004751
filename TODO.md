@@ -29,9 +29,9 @@
 
 | Partie | Progression (cases cochées / total) |
 |---|---|
-| 0. Préparation | / 6 |
+| 0. Préparation | 6 / 6 |
 | 1. Conception de la base | 8 / 8 |
-| 2. Jeu de données de test | / 6 |
+| 2. Jeu de données de test | 6 / 6 |
 | 3. Saisie des tournées | / 5 |
 | 4. Requêtes : bénéfices et rentabilité | / 6 |
 | 5. Pannes et disponibilité | / 5 |
@@ -45,10 +45,10 @@
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [x] | Dépôt Git créé et partagé avec l'enseignant | Fanaja | Fait | |
-| [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | Itso | Fait | |
-| [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | Fanaja | Fait | |
-| [x] | Connexion à la base configurée et testée | Itso | Fait | Config `app/config/database.php`, DB `livraison_moto` OK |
+| [x] | Dépôt Git créé et partagé avec l'enseignant | ETU004632 | Fait | |
+| [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | ETU004751 | Fait | |
+| [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | ETU004632 | Fait | |
+| [x] | Connexion à la base configurée et testée | ETU004751 | Fait | Config `app/config/database.php`, DB `livraison_moto` OK |
 | [x] | Répartition des tâches entre les deux membres du binôme | Binome | Fait | |
 | [x] | Lecture complète du sujet et liste des questions au besoin | Binome | Fait | |
 
@@ -56,14 +56,14 @@
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [x] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | Fanaja | Fait | note dans database/regles_gestion.md |
-| [x] | Modèle conceptuel de données (MCD) dessiné | Fanaja | Fait | Diagramme Mermaid dans `database/mcd.md` |
-| [x] | Modèle logique de données (MLD) rédigé | Fanaja | Fait | `database/mld.md` |
-| [x] | Tables de référence : motos, livreurs, dépôts, zones de livraison | Fanaja | Fait | `database/create_tables.sql` |
-| [x] | Distance en km définie par couple (dépôt de départ, zone de livraison) | Fanaja | Fait | Table `distances_depot_zone` |
-| [x] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone | Fanaja | Fait | Table `tournees` |
-| [x] | Table des pannes de moto (date de début, date de fin) | Fanaja | Fait | Table `pannes_moto` |
-| [x] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés) | Fanaja | Fait | Table `parametres_salaire` |
+| [x] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | ETU004632 | Fait | note dans database/regles_gestion.md |
+| [x] | Modèle conceptuel de données (MCD) dessiné | ETU004632 | Fait | Diagramme Mermaid dans `database/mcd.md` |
+| [x] | Modèle logique de données (MLD) rédigé | ETU004632 | Fait | `database/mld.md` |
+| [x] | Tables de référence : motos, livreurs, dépôts, zones de livraison | ETU004632 | Fait | `database/create_tables.sql` |
+| [x] | Distance en km définie par couple (dépôt de départ, zone de livraison) | ETU004632 | Fait | Table `distances_depot_zone` |
+| [x] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone | ETU004632 | Fait | Table `tournees` |
+| [x] | Table des pannes de moto (date de début, date de fin) | ETU004632 | Fait | Table `pannes_moto` |
+| [x] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés) | ETU004632 | Fait | Table `parametres_salaire` |
 
 Livrables de cette partie : schéma et script `database/create_tables.sql` dans le dépôt.
 
@@ -71,12 +71,12 @@ Livrables de cette partie : schéma et script `database/create_tables.sql` dans 
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Script `insert_data.sql` créé | | À faire | |
-| [ ] | Au moins 4 motos et 4 livreurs | | À faire | |
-| [ ] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances | | À faire | |
-| [ ] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour | | À faire | |
-| [ ] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | | À faire | |
-| [ ] | Pannes insérées, dont une qui chevauche deux mois | | À faire | |
+| [x] | Script `insert_data.sql` créé | ETU004751 | Fait | `database/insert_data.sql` (exécuter après `create_tables.sql`) |
+| [x] | Au moins 4 motos et 4 livreurs | ETU004751 | Fait | 4 motos et 4 livreurs |
+| [x] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances | ETU004751 | Fait | 2 dépôts, 4 zones, 8 distances |
+| [x] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour | ETU004751 | Fait | 13 tournées |
+| [x] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | ETU004751 | Fait | Rakoto Jean : moto 1 le 2026-04-10, moto 2 le 2026-04-11 |
+| [x] | Pannes insérées, dont une qui chevauche deux mois | ETU004751 | Fait | Panne moto 3 |
 
 ## 3. Saisie des tournées
 
