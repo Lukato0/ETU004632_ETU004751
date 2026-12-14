@@ -30,7 +30,7 @@
 | Partie | Progression (cases cochées / total) |
 |---|---|
 | 0. Préparation | / 6 |
-| 1. Conception de la base | / 8 |
+| 1. Conception de la base | 8 / 8 |
 | 2. Jeu de données de test | / 6 |
 | 3. Saisie des tournées | / 5 |
 | 4. Requêtes : bénéfices et rentabilité | / 6 |
@@ -45,27 +45,27 @@
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [x] | Dépôt Git créé et partagé avec l'enseignant | Fanaja | À faire | |
-| [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | Itso | À faire | |
-| [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | Fanaja | À faire | |
-| [x] | Connexion à la base configurée et testée | Itso | À faire | Test dans public/index.php |
-| [x] | Répartition des tâches entre les deux membres du binôme | Binome | À faire |  |
-| [x] | Lecture complète du sujet et liste des questions au besoin | Binome | À faire | |
+| [x] | Dépôt Git créé et partagé avec l'enseignant | Fanaja | Fait | |
+| [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | Itso | Fait | |
+| [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | Fanaja | Fait | |
+| [x] | Connexion à la base configurée et testée | Itso | Fait | Test dans public/index.php |
+| [x] | Répartition des tâches entre les deux membres du binôme | Binome | Fait |  |
+| [x] | Lecture complète du sujet et liste des questions au besoin | Binome | Fait | |
 
 ## 1. Conception de la base de données
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | | À faire | |
-| [ ] | Modèle conceptuel de données (MCD) dessiné | | À faire | |
-| [ ] | Modèle logique de données (MLD) rédigé | | À faire | |
-| [ ] | Tables de référence : motos, livreurs, dépôts, zones de livraison | | À faire | |
-| [ ] | Distance en km définie par couple (dépôt de départ, zone de livraison) | | À faire | |
-| [ ] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone | | À faire | |
-| [ ] | Table des pannes de moto (date de début, date de fin) | | À faire | |
-| [ ] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés) | | À faire | |
+| [x] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | Fanaja | Fait | note dans database/regles_gestion.md |
+| [x] | Modèle conceptuel de données (MCD) dessiné | Fanaja | Fait | Diagramme Mermaid dans `database/mcd.md` |
+| [x] | Modèle logique de données (MLD) rédigé | Fanaja | Fait | `database/mld.md` |
+| [x] | Tables de référence : motos, livreurs, dépôts, zones de livraison | Fanaja | Fait | `database/create_tables.sql` |
+| [x] | Distance en km définie par couple (dépôt de départ, zone de livraison) | Fanaja | Fait | Table `distances_depot_zone` |
+| [x] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone | Fanaja | Fait | Table `tournees` |
+| [x] | Table des pannes de moto (date de début, date de fin) | Fanaja | Fait | Table `pannes_moto` |
+| [x] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés) | Fanaja | Fait | Table `parametres_salaire` |
 
-Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql` dans le dépôt.
+Livrables de cette partie : schéma et script `database/create_tables.sql` dans le dépôt.
 
 ## 2. Jeu de données de test
 
