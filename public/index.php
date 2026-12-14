@@ -14,6 +14,7 @@ Flight::register('db', 'PDO', [$dsn, $db['user'], $db['pass'], [
 // ── route ───────────────────────────────────────────────────────────────────────────
 Flight::route('/', function () { Flight::redirect('/accueil'); });
 Flight::route('/accueil', function () { Flight::render('accueil'); });
+Flight::route('/benefices', function () { Flight::render('list'); });
 
 // ── start ───────────────────────────────────────────────────────────────────────────
 Flight::start();
