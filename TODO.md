@@ -136,7 +136,7 @@ Indice de conception : conserver l'historique des paramètres avec une date d'ap
 | [ ] | Page des tournées les plus rentables par jour (requête 4) | | À faire | |
 | [ ] | Pages pannes : saisie, motos disponibles, taux de pannes | | À faire | |
 | [ ] | Page salaire journalier et page de paramétrage des pourcentages | | À faire | |
-| [x] | Navigation entre les pages (menu) | | Fait | Menu partagé dans `app/views/components/nav.php` |
+| [ ] | Navigation entre les pages (menu) | | À faire | |
 
 ## 8. Finalisation
 
